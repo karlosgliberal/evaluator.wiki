@@ -20,3 +20,7 @@
 6. ionic build ios --prod --release  
  6.1 Si falla por toLowerCase cambiar `device.availability.toLowerCase().indexOf('unavailable') < 0` por `device.isAvailable` en `platforms/ios/cordova/lib/list-emulator-build-targets`
 7. Desde xcode archivar y generar el proyecto (revisar que esté marcado como legacy)
+8. Android
+ 8.1 ionic build android --prod --release
+ 8.2 jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore keystore_olmix.jks android-release-unsigned.apk Olmix
+ 8.3 $ANDROID_HOME/build-tools/28.0.3/zipalign -v 4 android-release-unsigned.apk android.apk
