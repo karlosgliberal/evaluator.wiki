@@ -16,7 +16,7 @@
 3. npm install
 4. Instalar gulp (npm install -g gulp@3.9.0) y ejecutar gulp (gulp)
 5. ionic platform add ios  
- 5.1. Si falla por cookie.js en el global cordova->cordova-lib->request (`/Users/mikelros/.nvm/versions/node/v4.9.1/lib/node_modules/cordova/node_modules/cordova-lib/node_modules/request`) copiar y pegar en node_modules/tough-cookie la versión 2.3.4 (probablemente tendrás la última)
+ 5.1. Si falla por cookie.js en el global cordova->cordova-lib->request (`/Users/mikelros/.nvm/versions/node/v4.9.1/lib/node_modules/cordova/node_modules/cordova-lib/node_modules/request`) copiar y pegar en node_modules/tough-cookie la versión 2.3.4 (probablemente tendrás la última).  
  5.2. Revisar que el <meta> de viewport tenga viewport-fit=cover
 6. ionic build ios --prod --release  
  6.1 Si falla por toLowerCase cambiar `device.availability.toLowerCase().indexOf('unavailable') < 0` por `device.isAvailable` en `platforms/ios/cordova/lib/list-emulator-build-targets`
