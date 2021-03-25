@@ -11,6 +11,7 @@
 ## Generar:
 
 0. NPM 4
+0. Instalar node gyp (npm install -g node-gyp@3.6.3)
 1. Instalar ionic (npm install -g ionic@1.3.22)
 2. Instalar cordova (npm install -g cordova@6.5.0)
 3. npm install
